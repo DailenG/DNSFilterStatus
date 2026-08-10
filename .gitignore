@@ -1,0 +1,26 @@
+# DNSFilterStatus Module .gitignore
+
+# PowerShell / Pester
+out/
+TestResults/
+*CodeCoverage.xml
+*.clixml
+
+# IDEs and Editors
+.vscode/
+.idea/
+.history/
+*.log
+*.tmp
+*.bak
+
+# OS-specific files
+Thumbs.db
+Ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Resilio Sync files
+.sync/
+!sync/
+*.sync
